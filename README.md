@@ -149,3 +149,34 @@ This project demonstrates an end-to-end data analytics workflow using multiple i
 **Project Type:** Data Analytics Portfolio Project  
 **Domain:** E-Commerce  
 **Tools:** Python | SQL Server | Excel | Power BI
+
+
+
+
+## Power BI Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](Dashboard%20Screenshot/Screenshot%202026-11-29%20184256.png)
+
+### 2. Sales Analysis
+![Sales Analysis](Dashboard%20Screenshot/Screenshot%202026-11-29%20184313.png)
+
+### 3. Customer Analysis
+![Customer Analysis](Dashboard%20Screenshot/Screenshot%202026-11-29%20184339.png)
+
+### 4. Product Analysis
+![Product Analysis](Dashboard%20Screenshot/Screenshot%202026-11-29%20184404.png)
+
+### 5. Delivery & Reviews
+![Delivery and Reviews](Dashboard%20Screenshot/Screenshot%202026-11-29%20184415.png)
+
+
+
+
+
+
+
+
+
+
+
